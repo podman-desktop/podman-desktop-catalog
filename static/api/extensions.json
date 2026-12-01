@@ -2814,6 +2814,27 @@
       "keywords": ["image", "checker", "grype", "syft"],
       "versions": [
         {
+          "version": "0.3.1",
+          "podmanDesktopVersion": "^1.26.0",
+          "preview": false,
+          "lastUpdated": "2026-11-16T17:12:52Z",
+          "ociUri": "ghcr.io/podman-desktop/extension-grype:0.3.1",
+          "files": [
+            {
+              "assetType": "icon",
+              "data": "https://registry.podman-desktop.io/api/extensions/podman-desktop/grype/0.3.1/icon.png"
+            },
+            {
+              "assetType": "README",
+              "data": "https://registry.podman-desktop.io/api/extensions/podman-desktop/grype/0.3.1/README.md"
+            },
+            {
+              "assetType": "LICENSE",
+              "data": "https://registry.podman-desktop.io/api/extensions/podman-desktop/grype/0.3.1/LICENSE"
+            }
+          ]
+        },
+        {
           "version": "0.3.0",
           "podmanDesktopVersion": "^1.26.0",
           "preview": false,
