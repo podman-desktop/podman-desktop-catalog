@@ -16,6 +16,7 @@ overrides:
   source-map-js@^1: ^1.2.2
   postcss-selector-parser@^7: ^7.1.6
   '@vitest/mocker@^5': ^5.0.5
+  cross-spawn@^7: ^7.1.2
 nodeLinker: hoisted
 allowBuilds:
   unrs-resolver: true
