@@ -2422,6 +2422,26 @@
       "keywords": ["rhel", "vm"],
       "versions": [
         {
+          "version": "0.14.2",
+          "preview": false,
+          "lastUpdated": "2026-12-07T08:41:42Z",
+          "ociUri": "ghcr.io/redhat-developer/podman-desktop-rhel-ext:0.14.2",
+          "files": [
+            {
+              "assetType": "icon",
+              "data": "https://registry.podman-desktop.io/api/extensions/redhat/rhel-vms/0.14.2/icon.png"
+            },
+            {
+              "assetType": "README",
+              "data": "https://registry.podman-desktop.io/api/extensions/redhat/rhel-vms/0.14.2/README.md"
+            },
+            {
+              "assetType": "LICENSE",
+              "data": "https://registry.podman-desktop.io/api/extensions/redhat/rhel-vms/0.14.2/LICENSE"
+            }
+          ]
+        },
+        {
           "version": "0.13.0",
           "preview": false,
           "lastUpdated": "2026-07-24T12:00:00Z",
